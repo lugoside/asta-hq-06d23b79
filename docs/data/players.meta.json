@@ -1,14 +1,14 @@
 {
-  "aggiornato": "2026-11-24T20:53:07+00:00",
-  "fonteAggiornata": "24/11/2026",
+  "aggiornato": "2026-11-30T23:42:42+00:00",
+  "fonteAggiornata": "30/11/2026",
   "sources": {
     "Listone": {
-      "fp": "e7425d4987a4",
-      "lastChanged": "2026-11-24T20:53:07+00:00"
+      "fp": "12f309590bd5",
+      "lastChanged": "2026-11-30T23:42:42+00:00"
     },
     "Infortuni": {
-      "fp": "341d3a220c49",
-      "lastChanged": "2026-11-24T10:26:18+00:00"
+      "fp": "9611a09c4042",
+      "lastChanged": "2026-11-30T23:42:42+00:00"
     },
     "Formazioni": {
       "fp": "a310307606ee",
@@ -19,19 +19,19 @@
       "lastChanged": "2026-11-24T10:26:18+00:00"
     },
     "Corner": {
-      "fp": "6cdfe0e65a04",
-      "lastChanged": "2026-11-24T20:53:07+00:00"
+      "fp": "301c9cb72026",
+      "lastChanged": "2026-11-30T23:42:42+00:00"
     }
   },
   "fonte": "fantacalcio.it — lista ufficiale 2026/27 (QUOT./FVM); nomi/rating da fantacalcio-online",
   "isDemo": false,
-  "numGiocatori": 546,
-  "numInfortunati": 75,
+  "numGiocatori": 549,
+  "numInfortunati": 74,
   "numFormazioni": 341,
   "consensoFormazioni": {
     "tit": 253,
     "ball": 88,
-    "ris": 205
+    "ris": 208
   },
   "numRigoristi": 60,
   "numPunizioni": 59,
@@ -42,10 +42,10 @@
   "numFantaRigoristi": 60,
   "numFantaPunizioni": 59,
   "perRuolo": {
-    "P": 67,
-    "D": 194,
+    "P": 68,
+    "D": 195,
     "C": 197,
-    "A": 88
+    "A": 89
   },
   "qiScaleCalibrato": 2.5,
   "stagione": "2026/27"
