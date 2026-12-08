@@ -1,10 +1,10 @@
 {
-  "aggiornato": "2026-12-08T00:03:46+00:00",
+  "aggiornato": "2026-12-08T11:17:32+00:00",
   "fonteAggiornata": "05/12/2026",
   "sources": {
     "Listone": {
-      "fp": "fbe196638a63",
-      "lastChanged": "2026-12-08T00:03:46+00:00"
+      "fp": "143bdf6ebc90",
+      "lastChanged": "2026-12-08T11:17:32+00:00"
     },
     "Infortuni": {
       "fp": "8c2fbcb35db1",
@@ -19,14 +19,14 @@
       "lastChanged": "2026-11-24T10:26:18+00:00"
     },
     "Corner": {
-      "fp": "c950e65de646",
-      "lastChanged": "2026-12-08T00:03:46+00:00"
+      "fp": "e16d0bf79de0",
+      "lastChanged": "2026-12-08T11:17:32+00:00"
     }
   },
   "fonte": "fantacalcio.it — lista ufficiale 2026/27 (QUOT./FVM); nomi/rating da fantacalcio-online",
   "isDemo": false,
   "numGiocatori": 550,
-  "numInfortunati": 69,
+  "numInfortunati": 67,
   "numFormazioni": 341,
   "consensoFormazioni": {
     "tit": 253,
