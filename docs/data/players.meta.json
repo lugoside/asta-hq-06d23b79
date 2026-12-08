@@ -1,10 +1,10 @@
 {
-  "aggiornato": "2026-12-08T11:17:32+00:00",
+  "aggiornato": "2026-12-08T22:05:18+00:00",
   "fonteAggiornata": "05/12/2026",
   "sources": {
     "Listone": {
-      "fp": "143bdf6ebc90",
-      "lastChanged": "2026-12-08T11:17:32+00:00"
+      "fp": "83e41a1e49e8",
+      "lastChanged": "2026-12-08T22:05:18+00:00"
     },
     "Infortuni": {
       "fp": "8c2fbcb35db1",
@@ -19,8 +19,8 @@
       "lastChanged": "2026-11-24T10:26:18+00:00"
     },
     "Corner": {
-      "fp": "e16d0bf79de0",
-      "lastChanged": "2026-12-08T11:17:32+00:00"
+      "fp": "f22a7a62a9c9",
+      "lastChanged": "2026-12-08T22:05:18+00:00"
     }
   },
   "fonte": "fantacalcio.it — lista ufficiale 2026/27 (QUOT./FVM); nomi/rating da fantacalcio-online",
@@ -37,7 +37,7 @@
   "numPunizioni": 59,
   "numCorner": 68,
   "numGoalTiers": 173,
-  "numGoalMossi": 57,
+  "numGoalMossi": 58,
   "numFantaTitolari": 219,
   "numFantaRigoristi": 60,
   "numFantaPunizioni": 59,
