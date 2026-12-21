@@ -11,40 +11,41 @@
         "Bellanova",
         "Scalvini",
         "Kristensen",
-        "Bernasconi",
+        "Zappacosta",
         "Kessié",
-        "Gaetano",
-        "Ederson",
+        "Pasalic",
+        "Elmas",
         "De Ketelaere",
-        "Scamacca",
-        "Rowe"
+        "Zalewski",
+        "Krstovic"
       ],
       "ballottaggi": [
-        "Hien",
-        "Zappacosta",
+        "Bernasconi",
         "Kolasinac",
         "Samardzic",
+        "Ederson",
         "Raspadori",
-        "Krstovic"
+        "Rowe",
+        "Scamacca"
       ]
     },
     "Bologna": {
       "titolari": [
         "Skorupski",
-        "Helland",
-        "Heggem",
+        "Darmian",
+        "Casale",
         "Theate",
         "Zortea",
         "Pobega",
         "Ferguson",
         "Miranda",
         "Orsolini",
-        "Dovbyk",
+        "Odgaard",
         "Cambiaghi"
       ],
       "ballottaggi": [
-        "Holm",
-        "Moro",
+        "Heggem",
+        "Mbangula",
         "Bernardeschi",
         "Piccoli"
       ]
@@ -52,28 +53,28 @@
     "Cagliari": {
       "titolari": [
         "Caprile",
-        "Zè Pedro",
+        "Zé Pedro",
         "Mina",
         "Rodriguez",
         "Obert",
-        "Adopo",
+        "Deiola",
         "Winks",
         "Romano",
+        "Adopo",
         "Maldini",
-        "Mendy",
-        "Fazzini"
+        "Nzola"
       ],
       "ballottaggi": [
         "Sugawara",
-        "Deiola"
+        "Fazzini"
       ]
     },
     "Como": {
       "titolari": [
         "Butez",
         "Yan Couto",
-        "Chalobah",
         "Ramon",
+        "Chalobah",
         "Valle",
         "Da Cunha",
         "Perrone",
@@ -86,8 +87,7 @@
         "Kaiki",
         "Kempf",
         "Milla",
-        "Rodriguez",
-        "Kean"
+        "Rodriguez"
       ]
     },
     "Fiorentina": {
@@ -95,19 +95,20 @@
         "De Gea",
         "Jimenez",
         "Dragusin",
-        "Ranieri",
         "Viery",
+        "Valedepenas",
         "Ndour",
-        "Fagioli",
+        "Oulai",
         "Atta",
         "Mastantuono",
         "Pellegrino",
-        "Pedro Goncalves"
+        "Njie"
       ],
       "ballottaggi": [
-        "Valdepenas",
-        "Oulai",
-        "Njie",
+        "Ranieri",
+        "Fagioli",
+        "Brescianini",
+        "Pedro Gonçalves",
         "Beto"
       ]
     },
@@ -123,12 +124,13 @@
         "Ghedjemis",
         "Schmid",
         "Kvernadze",
-        "Raimondo"
+        "Bobcek"
       ],
       "ballottaggi": [
+        "Cittadini",
         "Terzic",
-        "Grilitsch",
-        "Fini"
+        "Cichella",
+        "Raimondo"
       ]
     },
     "Genoa": {
@@ -137,17 +139,17 @@
         "Marcandalli",
         "Ostigard",
         "Vasquez",
-        "Ehizibue",
+        "Ellertsson",
         "Frendrup",
         "Sow",
-        "Baldanzi",
-        "Ellertsson",
-        "Osmajic",
-        "Colombo"
+        "Mitaj",
+        "Messias",
+        "Traore",
+        "Osmajic"
       ],
       "ballottaggi": [
-        "Drameh",
-        "Messias",
+        "Ehizibue",
+        "Baldanzi",
         "El Shaarawy",
         "Vitinha"
       ]
@@ -158,7 +160,7 @@
         "Bisseck",
         "Akanji",
         "Bastoni",
-        "Diouf",
+        "Spence",
         "Barella",
         "Calhanoglu",
         "Zielinski",
@@ -168,7 +170,7 @@
       ],
       "ballottaggi": [
         "Stones",
-        "Spence",
+        "Diouf",
         "Sucic",
         "Pio Esposito"
       ]
@@ -180,38 +182,39 @@
         "Bremer",
         "Lucumì",
         "Celik",
-        "Douglas Luiz",
         "McKennie",
-        "Conceiçao",
-        "Nico Gonzalez",
-        "Yildiz",
-        "Kolo Muani"
+        "Koopmeiners",
+        "Cambiaso",
+        "Kolo Muani",
+        "Woltemade",
+        "Yildiz"
       ],
       "ballottaggi": [
-        "Sarr",
+        "Kelly",
+        "Douglas Luiz",
         "Alajbegovic",
-        "Woltemade"
+        "Nico Gonzalez",
+        "Conceiçao"
       ]
     },
     "Lazio": {
       "titolari": [
         "Mandas",
-        "Marusic",
+        "Floriani",
         "Doekhi",
         "Provstgaard",
         "Nuno Tavares",
-        "Taylor",
-        "Rovella",
         "Frattesi",
-        "Cancellieri",
+        "Belahyane",
+        "Taylor",
+        "Isaksen",
         "Noslin",
         "Zaccagni"
       ],
       "ballottaggi": [
         "Sutalo",
-        "Floriani",
-        "Cataldi",
-        "Isaksen",
+        "Marusic",
+        "Rovella",
         "Pinamonti"
       ]
     },
@@ -222,70 +225,70 @@
         "Gaspar",
         "Tiago Gabriel",
         "Gallo",
-        "Ilic",
-        "Ngom",
         "Coulibaly",
-        "Pierotti",
+        "Ngom",
+        "Maleh",
+        "N'Dri",
         "Geubbels",
         "Monteiro"
       ],
       "ballottaggi": [
         "Siebert",
         "Berisha",
-        "N'dri",
+        "Fatah",
         "Stulic"
       ]
     },
     "Milan": {
       "titolari": [
         "Maignan",
-        "Gila",
+        "Tomori",
         "De Winter",
         "Pavlovic",
-        "Chukwueze",
-        "Modric",
-        "Rabiot",
         "Moreira",
+        "Modric",
+        "Musah",
+        "Bartesaghi",
         "Pulisic",
-        "Cissé",
+        "Rabiot",
         "Ramos"
       ],
       "ballottaggi": [
-        "Gabbia",
         "Estupinan",
-        "Musah",
-        "Saelemaekers"
+        "Hutchinson",
+        "Cisse",
+        "Chukwueze"
       ]
     },
     "Monza": {
       "titolari": [
-        "Tornqvist",
+        "Thiam",
         "Kouadio",
         "Ziolkowski",
         "Carboni",
         "Birindelli",
         "Pessina",
-        "Folorunsho",
+        "Colombo",
         "Mangas",
-        "Zeballos",
+        "Mota",
         "Robinson",
         "Varela"
       ],
       "ballottaggi": [
+        "Tornqvist",
+        "Lucchesi",
         "Akinsanmiro",
-        "Colpani",
-        "Ngonge",
-        "Cutrone"
+        "Touré"
       ]
     },
     "Napoli": {
       "titolari": [
-        "Meret",
+        "Milinkovic-Savic",
         "Di Lorenzo",
-        "Rrahmani",
+        "Rafa Marin",
         "Beukema",
-        "Spinazzola",
-        "De Bruyne",
+        "Olivera",
+        "Anguissa",
         "Lobotka",
         "McTominay",
         "Politano",
@@ -293,40 +296,40 @@
         "Lang"
       ],
       "ballottaggi": [
-        "Milinkovic",
-        "Marin",
-        "Olivera",
-        "Anguissa",
-        "Alisson",
+        "Spinazzola",
+        "Gilmour",
+        "Alisson Santos",
         "Neres"
       ]
     },
     "Parma": {
       "titolari": [
-        "Corvi",
+        "Daffara",
         "Delprato",
         "Troilo",
-        "Diego Carlos",
+        "Ndiaye",
         "Britschgi",
         "Bernabé",
         "Keita",
+        "Fabbian",
         "Valeri",
         "Touré",
-        "Lontani",
-        "Romero"
+        "Elphege"
       ],
       "ballottaggi": [
+        "Diego Carlos",
         "Sierro",
-        "Fabbian",
-        "Elphege"
+        "Nicolussi Caviglia",
+        "Lontani",
+        "Romero"
       ]
     },
     "Roma": {
       "titolari": [
         "Svilar",
-        "Hermoso",
         "Mancini",
-        "Balerdi",
+        "Ndicka",
+        "Hermoso",
         "Molina",
         "Cristante",
         "Kone",
@@ -336,7 +339,7 @@
         "Malen"
       ],
       "ballottaggi": [
-        "Ndicka",
+        "Balerdi",
         "Lulli",
         "Mora"
       ]
@@ -344,9 +347,9 @@
     "Sassuolo": {
       "titolari": [
         "Muric",
-        "Cinquegrano",
+        "Van der Brempt",
         "Idzes",
-        "Leysen",
+        "Caleta-Car",
         "Doig",
         "Bakola",
         "Matic",
@@ -357,30 +360,31 @@
       ],
       "ballottaggi": [
         "Obrador",
-        "Adzic",
+        "Sulemana",
         "Volpato",
         "Bowie"
       ]
     },
     "Torino": {
       "titolari": [
-        "Lucas Perri",
+        "Perri",
         "Comuzzo",
         "Coco",
-        "Comert",
+        "Gineitis",
         "Belghali",
-        "Mandragora",
-        "Fitz-Jim",
-        "Braganca",
-        "Cacciamani",
         "Vlasic",
+        "Mandragora",
+        "Casadei",
+        "Cacciamani",
+        "Adams",
         "Simeone"
       ],
       "ballottaggi": [
+        "Comert",
         "Fortini",
-        "Gineitis",
-        "Casadei",
-        "Adams"
+        "Bragança",
+        "Fitz-Jim",
+        "Zapata"
       ]
     },
     "Udinese": {
@@ -392,13 +396,14 @@
         "Vojvoda",
         "Ekkelenkamp",
         "Karlstrom",
-        "Piotrowski",
+        "Lovric",
         "Kamara",
         "Zaniolo",
         "Davis"
       ],
       "ballottaggi": [
         "Alaba",
+        "Palma",
         "Miller",
         "Unai Gomez"
       ]
@@ -406,21 +411,23 @@
     "Venezia": {
       "titolari": [
         "Stankovic",
-        "Bella-Kotchap",
-        "Schingtienne",
+        "Halhal",
+        "Moreno",
         "Juan Jesus",
         "Hainaut",
-        "Basic",
-        "Busio",
         "Kike Perez",
-        "Correia",
+        "Sohm",
+        "Busio",
+        "Haps",
         "Adams",
         "Yeboah"
       ],
       "ballottaggi": [
         "Mazzocchi",
-        "Haps",
-        "Sohm"
+        "Basic",
+        "Dagasso",
+        "Lauberbach",
+        "Adorante"
       ]
     }
   }
